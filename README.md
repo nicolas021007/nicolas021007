@@ -1,16 +1,33 @@
-## Hi there 👋
+## 👨‍💻 Nicolas R. Santos
 
-<!--
-**nicolas021007/nicolas021007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+- Sou aluno do curso ADS (Análise e Desenvolvimento de Sistemas);
+- Apaixonado pela área de desenvolvimento
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Entusiasta do saber
+
+## 👾Linguagens 
+
+<div style="display: inline">
+<img widht="50" height="50" src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000 ">
+<img widht="50" height="50" src="https://img.icons8.com/?size=100&id=21278&format=png&color=000000">
+<img widht="50" height="50" src="https://img.icons8.com/?size=100&id=PXTY4q2Sq2lG&format=png&color=000000">
+<img widht="50" height="50" src="https://img.icons8.com/?size=100&id=13441&format=png&color=000000">
+<img widht="50" height="50" src="https://img.icons8.com/?size=100&id=13679&format=png&color=000000">
+<img widht="50" height="50"src="https://img.icons8.com/?size=100&id=fAMVO_fuoOuC&format=png&color=000000">
+<img widht="50" height="50"src="https://img.icons8.com/?size=100&id=shQTXiDQiQVR&format=png&color=000000">
+<img widht="50" height="50" src="https://img.icons8.com/?size=100&id=55251&format=png&color=000000">
+  
+</div>
+
+
+<h2> 🤖 Banco de dados</h2>
+<div style="display: inline">
+<img widht="50" height="50"src="https://img.icons8.com/?size=100&id=UFXRpPFebwa2&format=png&color=000000"><br>
+</div>
+
+
+
+
+   
+
