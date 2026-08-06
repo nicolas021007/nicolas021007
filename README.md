@@ -28,10 +28,35 @@
 
 <h2>Projetos Realizados</h2>
 
-<a href="https://github.com/AlvesTK/final_frame_cinema.git">Frame final</a>
-<p>Site de compra de ingresso de cinema, realizado por 6 pessoas, como forma de aprendizado em grupo.</p>
-<a href="https://github.com/nicolas021007/biblioteca_API.git"><Biblioteca_API/a>
-<p>API REST desenvolvida em Python com FastAPI para gerenciamento de um acervo de livros, simulando o funcionamento de uma biblioteca real. Permite cadastrar, consultar, atualizar e remover livros, armazenando informações como título, autor e valor.</p>
+<h3> 🎬 Frame final </h3>
+
+<p>- Site desenvolvido para o curso de Desenvolvimento Web, simulando uma plataforma de compra de ingressos de cinema. O usuário pode escolher o filme, selecionar a quantidade de ingressos e os assentos, definir o horário da sessão, adicionar alimentos (pipoca, bebidas, etc.) e finalizar a compra com a geração do comprovante.
+
+Projeto em equipe construído com HTML, CSS, JavaScript e Bootstrap 5, com foco em interface responsiva e experiência de compra intuitiva, do início da seleção até a confirmação do pedido.
+
+Tecnologias: HTML · CSS · JavaScript · Bootstrap 5
+
+Repositório: github.com/AlvesTK/final_frame_cinema</p>
+
+
+<h3>📚 Biblioteca_API </h3>
+  
+<p> - API REST desenvolvida em Python com FastAPI para gerenciamento de um acervo de livros, simulando o funcionamento de uma biblioteca real. Permite cadastrar, consultar, atualizar e remover livros, armazenando informações como título, autor e valor.
+
+O projeto segue a arquitetura DDD (Domain-Driven Design), com separação clara entre camadas de schemas, domain, services, repositories e routers, garantindo organização, manutenibilidade e escalabilidade do código.
+
+Desenvolvido em parceria com Felipe Figueiredo como projeto acadêmico do curso de ADS na Estácio.
+
+Tecnologias: Python · FastAPI · API REST · Arquitetura DDD
+</p>
+
+
+<p>Repositorio: <a href =" https://github.com/nicolas021007/biblioteca_API.git"></a></p> 
+
+
+
+
+
 
 
 
