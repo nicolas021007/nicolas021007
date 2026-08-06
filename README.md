@@ -51,8 +51,13 @@ Tecnologias: Python · FastAPI · API REST · Arquitetura DDD
 </p>
 
 
-<p>Repositorio: <a href =" https://github.com/nicolas021007/biblioteca_API.git"></a></p> 
+<p>Repositorio: github.com/nicolas021007/biblioteca_API.git </p> 
 
+<h3> 🎓 Plataforma Curso API</h3>
+
+<p>- API REST desenvolvida em Python com FastAPI para gerenciamento de uma plataforma de cursos, permitindo o cadastro de cursos e alunos, além da verificação de matrículas. O foco do projeto é a matrícula de estudantes em cursos  não envolvendo venda ou pagamento.
+
+O projeto foi construído seguindo os princípios do Domain Driven Design (DDD), com separação clara de responsabilidades entre as camadas da aplicação, garantindo organização, manutenibilidade e escalabilidade do código.</p>
 
 
 
