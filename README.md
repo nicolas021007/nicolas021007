@@ -36,7 +36,7 @@ Projeto em equipe construído com HTML, CSS, JavaScript e Bootstrap 5, com foco 
 
 Tecnologias: HTML · CSS · JavaScript · Bootstrap 5
 
-Repositório: github.com/AlvesTK/final_frame_cinema</p>
+Repositório: https://github.com/AlvesTK/final_frame_cinema</p>
 
 
 <h3>📚 Biblioteca_API </h3>
@@ -51,7 +51,7 @@ Tecnologias: Python · FastAPI · API REST · Arquitetura DDD
 </p>
 
 
-<p>Repositorio: github.com/nicolas021007/biblioteca_API.git </p> 
+<p>Repositorio: https://github.com/nicolas021007/biblioteca_API.git </p> 
 
 <h3> 🎓 Plataforma Curso API</h3>
 
@@ -61,7 +61,18 @@ O projeto foi construído seguindo os princípios do Domain Driven Design (DDD),
 
 Tecnologias : Python · FastAPI · Tortoise ORM · SQLite · Arquitetura DDD
 
-Repositorio: github.com/nicolas021007/plataforma_cursos_API.git</p>
+Repositorio: https://github.com/nicolas021007/plataforma_cursos_API.git</p>
+
+<h3> 🏦 System banco Py</h3>
+
+<p>Sistema bancário desenvolvido em Python aplicando os conceitos de Programação Orientada a Objetos (POO), simulando as operações básicas de um banco: criação de contas, depósitos, saques e transferências, com controle de saldo e extrato de movimentações.
+
+O projeto teve como foco a aplicação prática dos pilares da POO, encapsulamento, herança, polimorfismo e abstração na modelagem de entidades como conta, cliente e transação.
+
+Tecnologias utilizadas : Python · Programação Orientada a Objetos (POO)
+
+Repositorio: https://github.com/nicolas021007/Sistem_Banco_py.git
+</p>
 
 
 
