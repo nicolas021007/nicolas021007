@@ -6,7 +6,7 @@
 
 - Entusiasta do saber
 
-## 👾Linguagens 
+## 👾Linguagens e Frameworks
 
 <div style="display: inline">
 <img widht="50" height="50" src="https://img.icons8.com/?size=100&id=20909&format=png&color=000000 ">
@@ -17,13 +17,17 @@
 <img widht="50" height="50"src="https://img.icons8.com/?size=100&id=fAMVO_fuoOuC&format=png&color=000000">
 <img widht="50" height="50"src="https://img.icons8.com/?size=100&id=shQTXiDQiQVR&format=png&color=000000">
 <img widht="50" height="50" src="https://img.icons8.com/?size=100&id=55251&format=png&color=000000">
-  
+<img width="50"  height="50" alt="image" src="https://github.com/user-attachments/assets/43e07b70-aa1c-4034-9ce4-beb6afeae5fc" />
+
+
 </div>
 
 
 <h2> 🤖 Banco de dados</h2>
 <div style="display: inline">
-<img widht="50" height="50"src="https://img.icons8.com/?size=100&id=UFXRpPFebwa2&format=png&color=000000"><br>
+<img widht="50" height="50"src="https://img.icons8.com/?size=100&id=UFXRpPFebwa2&format=png&color=000000">
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/28c9662a-e8ca-4162-959e-6256516043d0" /><br>
+
 </div>
 
 <h2>Projetos Realizados</h2>
